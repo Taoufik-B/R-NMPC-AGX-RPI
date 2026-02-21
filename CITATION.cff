@@ -33,3 +33,19 @@ abstract: >
   Raspberry Pi 5 and NVIDIA Jetson AGX Xavier. Includes ablation study, Latin Hypercube
   sensitivity analysis, curvature constraint comparison, and ISS disturbance rejection
   experiments.
+preferred-citation:
+  type: article
+  title: "Real-Time Embedded NMPC for Autonomous Vehicle Path Tracking with Curvature-Aware Velocity Adaptation and Sensitivity Analysis"
+  authors:
+    - family-names: Belkebir
+      given-names: Taoufik
+    - family-names: Belkebir
+      given-names: Hicham
+    - family-names: Mansouri
+      given-names: Anass
+  journal: "Automation"
+  volume: 1
+  issue: 1
+  year: 2026
+  publisher:
+    name: "MDPI"

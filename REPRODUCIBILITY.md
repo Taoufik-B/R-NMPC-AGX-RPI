@@ -4,7 +4,7 @@
 
 **Authors:** Taoufik Belkebir, Hicham Belkebir, Anass Mansouri
 
-**Date:** October 2025
+**Date:** February 2026
 
 ---
 
@@ -553,14 +553,13 @@ Expected execution times on reference platforms:
 If you use this code in your research, please cite:
 
 ```bibtex
-@article{belkebir2025nmpc,
+@article{belkebir2026nmpc,
   title={Real-Time Embedded NMPC for Autonomous Vehicle Path Tracking with Curvature-Aware Velocity Adaptation and Sensitivity Analysis},
   author={Belkebir, Taoufik and Belkebir, Hicham and Mansouri, Anass},
   journal={Automation},
   volume={1},
   number={1},
-  pages={0--30},
-  year={2025},
+  year={2026},
   publisher={MDPI}
 }
 ```
@@ -572,7 +571,7 @@ If you use this code in your research, please cite:
 For issues and questions:
 
 - **GitHub Issues:** https://github.com/Taoufik-B/R-NMPC-AGX-RPI/issues
-- **Email:** taoufik.belkebir@outlook.de
+- **Email:** belkebir.taoufik@usmba.ac.ma
 - **Documentation:** See `docs/` directory
 
 ---
@@ -583,4 +582,4 @@ This project is licensed under the Creative Commons Attribution (CC BY 4.0) Lice
 
 ---
 
-**Last Updated:** October 29, 2025
+**Last Updated:** February 21, 2026

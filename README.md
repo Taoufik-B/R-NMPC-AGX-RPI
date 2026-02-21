@@ -437,16 +437,15 @@ Expected execution times:
 If you use this code in your research, please cite:
 
 ```bibtex
-@article{belkebir2025nmpc,
+@article{belkebir2026nmpc,
   title={Real-Time Embedded NMPC for Autonomous Vehicle Path Tracking with
          Curvature-Aware Velocity Adaptation and Sensitivity Analysis},
   author={Belkebir, Taoufik and Belkebir, Hicham and Mansouri, Anass},
   journal={Automation},
   volume={1},
   number={1},
-  year={2025},
-  publisher={MDPI},
-  doi={10.3390/automation1010000}
+  year={2026},
+  publisher={MDPI}
 }
 ```
 
@@ -501,4 +500,4 @@ See [LICENSE](LICENSE) for details.
 
 ---
 
-_Last Updated: October 29, 2025_
+_Last Updated: February 21, 2026_
