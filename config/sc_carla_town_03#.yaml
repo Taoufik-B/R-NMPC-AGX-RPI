@@ -1,0 +1,18 @@
+id: sc_carla_town_03#
+objective: "The main goal of the compain is to evaluate ..."
+scenarios:
+  # - roundbaout
+  - sc_carla_town_03_roundabout_r#010_10
+  - sc_carla_town_03_roundabout_g#010_10
+  - sc_carla_town_03_roundabout_b#010_10
+  - sc_carla_town_03_roundabout_0#010_10
+
+  # - intersection
+  - sc_carla_town_03_intersection_r#010_10
+  - sc_carla_town_03_intersection_g#010_10
+  - sc_carla_town_03_intersection_b#010_10
+  # - straight
+  - sc_carla_town_03_straight_0#010_10
+scenario_ablation: "sc_carla_town_03_roundabout_0#010_10"
+scenario_sensitivity: "sc_carla_town_03_roundabout_0#010_10"
+

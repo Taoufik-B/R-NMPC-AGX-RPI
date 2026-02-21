@@ -1,0 +1,42 @@
+# ============================================================
+# R-NMPC-AGX-RPI — Python Dependencies
+# ============================================================
+# Manuscript: "Real-Time Embedded NMPC for Autonomous Vehicle
+#   Path Tracking with Curvature-Aware Velocity Adaptation
+#   and Sensitivity Analysis"
+# Authors: T. Belkebir, H. Belkebir, A. Mansouri
+# ============================================================
+#
+# Install:  pip install -r requirements.txt
+# Python:   >= 3.8 (tested on 3.9, 3.11)
+# ============================================================
+
+# --- Core: Optimization & Numerics ---
+casadi>=3.5.5          # NLP solver framework (IPOPT + MUMPS)
+numpy>=1.21.0          # Array computation
+scipy>=1.7.0           # Scientific computing
+
+# --- Visualisation ---
+matplotlib>=3.4.0      # Plotting (publication figures)
+seaborn>=0.12.0        # Statistical visualisation
+
+# --- Data & Config ---
+pandas>=1.3.0          # DataFrames / CSV export
+pyyaml>=5.4.0          # YAML configuration loader
+tabulate>=0.9.0        # Pretty-print tables
+
+# --- Design of Experiments ---
+pyDOE>=0.3.8           # Latin Hypercube Sampling (sensitivity analysis)
+
+# --- Testing ---
+pytest>=7.0.0          # Unit / integration tests
+
+# --- Optional: CARLA simulator (hardware-in-loop) ---
+# CARLA is NOT pip-installable on most systems.
+# Download the Python egg from:
+#   https://github.com/carla-simulator/carla/releases
+# Then: pip install /path/to/carla-0.9.16-cpXX-linux_x86_64.whl
+# carla==0.9.16
+
+# --- Optional: Jupyter (analysis notebooks) ---
+# jupyter>=1.0.0

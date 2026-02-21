@@ -1,0 +1,41 @@
+id: sc_carla_town_03#_optimized
+objective: "Optimized campaign based on velocity study findings - for manuscript publication"
+scenarios:
+  # Roundabout scenarios - use Improved Throttle Mapping (CTE: 0.2008m)
+  - sc_carla_town_03_roundabout_r#010_10
+  - sc_carla_town_03_roundabout_g#010_10
+  - sc_carla_town_03_roundabout_b#010_10
+  - sc_carla_town_03_roundabout_0#010_10
+
+  # Intersection scenarios - use Improved Throttle Mapping (CTE: 0.2008m)
+  - sc_carla_town_03_intersection_r#010_10
+  - sc_carla_town_03_intersection_g#010_10
+  - sc_carla_town_03_intersection_b#010_10
+
+  # Straight scenario - use Enhanced PID Gains (CTE: 0.0361m)
+  - sc_carla_town_03_straight_0#010_10
+
+scenario_ablation: "sc_carla_town_03_roundabout_0#010_10"
+scenario_sensitivity: "sc_carla_town_03_roundabout_0#010_10"
+
+# Optimization settings (applied per-scenario in runtime)
+optimizations:
+  straight:
+    name: "Enhanced PID Gains"
+    description: "Best for straight paths - Velocity study result"
+    v_road_speed_limit: 12
+    carla_pid_kp: 1.2
+    carla_pid_ki: 0.002
+    carla_pid_kd: 0.035
+
+  roundabout:
+    name: "Improved Throttle Mapping"
+    description: "Best for curved paths - Velocity study result"
+    v_road_speed_limit: 12
+    carla_throttle_max: 2.0
+
+  intersection:
+    name: "Improved Throttle Mapping"
+    description: "Best for intersection maneuvers - Velocity study result"
+    v_road_speed_limit: 12
+    carla_throttle_max: 2.0

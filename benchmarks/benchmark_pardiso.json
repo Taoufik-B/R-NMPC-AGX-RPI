@@ -1,0 +1,1432 @@
+{
+  "system_info": {
+    "platform": "Linux-5.19.0-41-generic-x86_64-with-glibc2.35",
+    "processor": "x86_64",
+    "architecture": "x86_64",
+    "python_version": "3.11.13",
+    "cpu_count_logical": 16,
+    "cpu_count_physical": 8,
+    "total_memory_gb": 42.94007110595703,
+    "casadi_version": "3.7.2",
+    "timestamp": "2025-10-28T10:51:30.452951"
+  },
+  "solver": "pardiso",
+  "benchmarks": [
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 2,
+      "num_threads": 1,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.001827027001127135,
+          0.0013123230000928743,
+          0.0011183890001120744
+        ],
+        "mean_time": 0.0014192463337773613,
+        "std_time": 0.00029901661446069997,
+        "min_time": 0.0011183890001120744,
+        "max_time": 0.001827027001127135,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1884.484375,
+          "memory_peak_mb": 1885.16015625,
+          "memory_delta_mb": 0.67578125
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 2,
+      "num_threads": 2,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.004172064000158571,
+          0.0012128109992772806,
+          0.000973398999121855
+        ],
+        "mean_time": 0.002119424666185902,
+        "std_time": 0.0014547223567823117,
+        "min_time": 0.000973398999121855,
+        "max_time": 0.004172064000158571,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1885.16015625,
+          "memory_peak_mb": 1887.08984375,
+          "memory_delta_mb": 1.9296875
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 2,
+      "num_threads": 4,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0011260530009167269,
+          0.0009522579985059565,
+          0.0008244519995059818
+        ],
+        "mean_time": 0.0009675876663095551,
+        "std_time": 0.00012360431505201744,
+        "min_time": 0.0008244519995059818,
+        "max_time": 0.0011260530009167269,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1887.08984375,
+          "memory_peak_mb": 1887.09375,
+          "memory_delta_mb": 0.00390625
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 2,
+      "num_threads": 8,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.001331681000010576,
+          0.0009456259995204164,
+          0.0009586300002411008
+        ],
+        "mean_time": 0.0010786456665906978,
+        "std_time": 0.0001790017429670591,
+        "min_time": 0.0009456259995204164,
+        "max_time": 0.001331681000010576,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1887.09375,
+          "memory_peak_mb": 1887.09765625,
+          "memory_delta_mb": 0.00390625
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 2,
+      "num_threads": 12,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0018707119997998234,
+          0.001005289999739034,
+          0.0009852519997366471
+        ],
+        "mean_time": 0.0012870846664251683,
+        "std_time": 0.00041276791587002985,
+        "min_time": 0.0009852519997366471,
+        "max_time": 0.0018707119997998234,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1887.09765625,
+          "memory_peak_mb": 1887.09765625,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 2,
+      "num_threads": 16,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0016541029999643797,
+          0.0010386249996372499,
+          0.001028836000841693
+        ],
+        "mean_time": 0.0012405213334811076,
+        "std_time": 0.0002924737051003221,
+        "min_time": 0.001028836000841693,
+        "max_time": 0.0016541029999643797,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1887.09765625,
+          "memory_peak_mb": 1887.09765625,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 4,
+      "method": "multiprocessing",
+      "num_processes": 8,
+      "result": {
+        "serial_time": 0.00500141500015161,
+        "parallel_time": 0.29527575800057093,
+        "speedup": 0.016938115861654782
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 4,
+      "num_threads": 1,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.001709590000245953,
+          0.001374233001115499,
+          0.001341639999736799
+        ],
+        "mean_time": 0.001475154333699417,
+        "std_time": 0.00016630421371000985,
+        "min_time": 0.001341639999736799,
+        "max_time": 0.001709590000245953,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1890.2578125,
+          "memory_peak_mb": 1891.71875,
+          "memory_delta_mb": 1.4609375
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 4,
+      "num_threads": 2,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0019127429986838251,
+          0.0015371979989140527,
+          0.0013571899999078596
+        ],
+        "mean_time": 0.0016023769991685792,
+        "std_time": 0.00023143899148281915,
+        "min_time": 0.0013571899999078596,
+        "max_time": 0.0019127429986838251,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1891.71875,
+          "memory_peak_mb": 1893.015625,
+          "memory_delta_mb": 1.296875
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 4,
+      "num_threads": 4,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0073806259988487,
+          0.00574907699956384,
+          0.0022514359989145305
+        ],
+        "mean_time": 0.005127046332442357,
+        "std_time": 0.0021396789676624965,
+        "min_time": 0.0022514359989145305,
+        "max_time": 0.0073806259988487,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1889.5390625,
+          "memory_peak_mb": 1895.59765625,
+          "memory_delta_mb": 6.05859375
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 4,
+      "num_threads": 8,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.004395273999762139,
+          0.00424578499951167,
+          0.0026479799998924136
+        ],
+        "mean_time": 0.0037630129997220743,
+        "std_time": 0.0007908057845559892,
+        "min_time": 0.0026479799998924136,
+        "max_time": 0.004395273999762139,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1895.59765625,
+          "memory_peak_mb": 1895.6015625,
+          "memory_delta_mb": 0.00390625
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 4,
+      "num_threads": 12,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0019454749999567866,
+          0.0016703740002412815,
+          0.0017984219994104933
+        ],
+        "mean_time": 0.0018047569998695205,
+        "std_time": 0.00011239881133484613,
+        "min_time": 0.0016703740002412815,
+        "max_time": 0.0019454749999567866,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1895.6015625,
+          "memory_peak_mb": 1895.59765625,
+          "memory_delta_mb": -0.00390625
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 4,
+      "num_threads": 16,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0029638819996762322,
+          0.003703768999912427,
+          0.002492751000318094
+        ],
+        "mean_time": 0.003053467333302251,
+        "std_time": 0.0004984377579571519,
+        "min_time": 0.002492751000318094,
+        "max_time": 0.003703768999912427,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1895.59765625,
+          "memory_peak_mb": 1895.59375,
+          "memory_delta_mb": -0.00390625
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 8,
+      "method": "multiprocessing",
+      "num_processes": 8,
+      "result": {
+        "serial_time": 0.008613665000666515,
+        "parallel_time": 0.3028543729997182,
+        "speedup": 0.028441606820300166
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 8,
+      "num_threads": 1,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0033347660009894753,
+          0.002957417998914025,
+          0.003381987999091507
+        ],
+        "mean_time": 0.0032247239996650023,
+        "std_time": 0.0001899944785238039,
+        "min_time": 0.002957417998914025,
+        "max_time": 0.003381987999091507,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1898.1171875,
+          "memory_peak_mb": 1898.40625,
+          "memory_delta_mb": 0.2890625
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 8,
+      "num_threads": 2,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.003102407999904244,
+          0.00252099499994074,
+          0.0033534720005263807
+        ],
+        "mean_time": 0.002992291666790455,
+        "std_time": 0.0003486628689147885,
+        "min_time": 0.00252099499994074,
+        "max_time": 0.0033534720005263807,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1898.40625,
+          "memory_peak_mb": 1899.67578125,
+          "memory_delta_mb": 1.26953125
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 8,
+      "num_threads": 4,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.005121726000652416,
+          0.002844829999958165,
+          0.002857885998309939
+        ],
+        "mean_time": 0.0036081473329735068,
+        "std_time": 0.0010702750120764092,
+        "min_time": 0.002844829999958165,
+        "max_time": 0.005121726000652416,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1895.48046875,
+          "memory_peak_mb": 1901.41015625,
+          "memory_delta_mb": 5.9296875
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 8,
+      "num_threads": 8,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0150894549988152,
+          0.010061680000944762,
+          0.006446493000112241
+        ],
+        "mean_time": 0.010532542666624067,
+        "std_time": 0.0035441483946738483,
+        "min_time": 0.006446493000112241,
+        "max_time": 0.0150894549988152,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1895.48828125,
+          "memory_peak_mb": 1907.5859375,
+          "memory_delta_mb": 12.09765625
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 8,
+      "num_threads": 12,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0038985939991107443,
+          0.003795956001340528,
+          0.005504254000697983
+        ],
+        "mean_time": 0.004399601333716419,
+        "std_time": 0.0007822304756905869,
+        "min_time": 0.003795956001340528,
+        "max_time": 0.005504254000697983,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1907.5859375,
+          "memory_peak_mb": 1907.58984375,
+          "memory_delta_mb": 0.00390625
+        }
+      }
+    },
+    {
+      "problem_size_N": 10000,
+      "num_problems_M": 8,
+      "num_threads": 16,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.003954172001613188,
+          0.003995009999925969,
+          0.004377527999167796
+        ],
+        "mean_time": 0.004108903333568985,
+        "std_time": 0.00019067659138377705,
+        "min_time": 0.003954172001613188,
+        "max_time": 0.004377527999167796,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1907.58984375,
+          "memory_peak_mb": 1907.6015625,
+          "memory_delta_mb": 0.01171875
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 2,
+      "num_threads": 1,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.013765527000941802,
+          0.0068535369991877815,
+          0.004256875999999465
+        ],
+        "mean_time": 0.008291980000043017,
+        "std_time": 0.004012933230149943,
+        "min_time": 0.004256875999999465,
+        "max_time": 0.013765527000941802,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1910.05859375,
+          "memory_peak_mb": 1910.8203125,
+          "memory_delta_mb": 0.76171875
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 2,
+      "num_threads": 2,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0113699439989432,
+          0.008922279999751481,
+          0.006936817999303457
+        ],
+        "mean_time": 0.009076347332666046,
+        "std_time": 0.0018130920347064609,
+        "min_time": 0.006936817999303457,
+        "max_time": 0.0113699439989432,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1910.8203125,
+          "memory_peak_mb": 1917.5625,
+          "memory_delta_mb": 6.7421875
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 2,
+      "num_threads": 4,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.006655264000073657,
+          0.010343310999815003,
+          0.009041780000188737
+        ],
+        "mean_time": 0.008680118333359133,
+        "std_time": 0.001527202680069187,
+        "min_time": 0.006655264000073657,
+        "max_time": 0.010343310999815003,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1917.5625,
+          "memory_peak_mb": 1917.5625,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 2,
+      "num_threads": 8,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.0058228279995091725,
+          0.005245172998911585,
+          0.00551116600036039
+        ],
+        "mean_time": 0.005526388999593716,
+        "std_time": 0.0002360722060558212,
+        "min_time": 0.005245172998911585,
+        "max_time": 0.0058228279995091725,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1917.5625,
+          "memory_peak_mb": 1917.5625,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 2,
+      "num_threads": 12,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.007260000998940086,
+          0.0056502139996155165,
+          0.006563877001099172
+        ],
+        "mean_time": 0.006491363999884925,
+        "std_time": 0.0006591899813697734,
+        "min_time": 0.0056502139996155165,
+        "max_time": 0.007260000998940086,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1917.5625,
+          "memory_peak_mb": 1917.5625,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 2,
+      "num_threads": 16,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.006231225001101848,
+          0.009092177999264095,
+          0.007474385000023176
+        ],
+        "mean_time": 0.007599262666796373,
+        "std_time": 0.0011713123233272516,
+        "min_time": 0.006231225001101848,
+        "max_time": 0.009092177999264095,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1917.5625,
+          "memory_peak_mb": 1917.5625,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 4,
+      "method": "multiprocessing",
+      "num_processes": 8,
+      "result": {
+        "serial_time": 0.024023691001275438,
+        "parallel_time": 0.41134500399857643,
+        "speedup": 0.05840277812480391
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 4,
+      "num_threads": 1,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.007291220999832149,
+          0.006551902999490267,
+          0.006398507999620051
+        ],
+        "mean_time": 0.006747210666314156,
+        "std_time": 0.00038973746610341387,
+        "min_time": 0.006398507999620051,
+        "max_time": 0.007291220999832149,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1927.9765625,
+          "memory_peak_mb": 1929.8984375,
+          "memory_delta_mb": 1.921875
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 4,
+      "num_threads": 2,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.010287329998391215,
+          0.011152340999615262,
+          0.013206924999394687
+        ],
+        "mean_time": 0.011548865332467054,
+        "std_time": 0.0012244542736470495,
+        "min_time": 0.010287329998391215,
+        "max_time": 0.013206924999394687,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1929.8984375,
+          "memory_peak_mb": 1936.59375,
+          "memory_delta_mb": 6.6953125
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 4,
+      "num_threads": 4,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.029703005999181187,
+          0.023186462000012398,
+          0.012003071000435739
+        ],
+        "mean_time": 0.021630846333209774,
+        "std_time": 0.007309212443533382,
+        "min_time": 0.012003071000435739,
+        "max_time": 0.029703005999181187,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1919.91015625,
+          "memory_peak_mb": 1947.515625,
+          "memory_delta_mb": 27.60546875
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 4,
+      "num_threads": 8,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.014856929999950808,
+          0.011604683000769,
+          0.011421839000831824
+        ],
+        "mean_time": 0.012627817333850544,
+        "std_time": 0.0015779872075325843,
+        "min_time": 0.011421839000831824,
+        "max_time": 0.014856929999950808,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1947.515625,
+          "memory_peak_mb": 1947.51171875,
+          "memory_delta_mb": -0.00390625
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 4,
+      "num_threads": 12,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.01499797999895236,
+          0.008266270999229164,
+          0.010349952999604284
+        ],
+        "mean_time": 0.011204734665928603,
+        "std_time": 0.0028138899868392986,
+        "min_time": 0.008266270999229164,
+        "max_time": 0.01499797999895236,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1947.51171875,
+          "memory_peak_mb": 1947.5078125,
+          "memory_delta_mb": -0.00390625
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 4,
+      "num_threads": 16,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.01201475200105051,
+          0.014760120999198989,
+          0.011489238999274676
+        ],
+        "mean_time": 0.012754703999841391,
+        "std_time": 0.001434181296011348,
+        "min_time": 0.011489238999274676,
+        "max_time": 0.014760120999198989,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1947.5078125,
+          "memory_peak_mb": 1947.50390625,
+          "memory_delta_mb": -0.00390625
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 8,
+      "method": "multiprocessing",
+      "num_processes": 8,
+      "result": {
+        "serial_time": 0.05848365699966962,
+        "parallel_time": 0.5169792950000556,
+        "speedup": 0.1131257239221995
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 8,
+      "num_threads": 1,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.01212745900011214,
+          0.01072449299863365,
+          0.00926302200059581
+        ],
+        "mean_time": 0.010704991333113867,
+        "std_time": 0.0011694828108379251,
+        "min_time": 0.00926302200059581,
+        "max_time": 0.01212745900011214,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1959.5234375,
+          "memory_peak_mb": 1965.24609375,
+          "memory_delta_mb": 5.72265625
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 8,
+      "num_threads": 2,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.02433813900097448,
+          0.0167789229999471,
+          0.02071437800077547
+        ],
+        "mean_time": 0.020610480000565683,
+        "std_time": 0.003086911372594813,
+        "min_time": 0.0167789229999471,
+        "max_time": 0.02433813900097448,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1965.24609375,
+          "memory_peak_mb": 1976.46875,
+          "memory_delta_mb": 11.22265625
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 8,
+      "num_threads": 4,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.03439736699874629,
+          0.02675877000001492,
+          0.01974314300059632
+        ],
+        "mean_time": 0.02696642666645251,
+        "std_time": 0.005984363581608637,
+        "min_time": 0.01974314300059632,
+        "max_time": 0.03439736699874629,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1950.640625,
+          "memory_peak_mb": 1981.0546875,
+          "memory_delta_mb": 30.4140625
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 8,
+      "num_threads": 8,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.05769881700143742,
+          0.0446393390011508,
+          0.04109728100047505
+        ],
+        "mean_time": 0.04781181233435442,
+        "std_time": 0.007139149794629072,
+        "min_time": 0.04109728100047505,
+        "max_time": 0.05769881700143742,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1950.640625,
+          "memory_peak_mb": 1963.4921875,
+          "memory_delta_mb": 12.8515625
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 8,
+      "num_threads": 12,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.05105944200113299,
+          0.0305732770011673,
+          0.027451973999632173
+        ],
+        "mean_time": 0.03636156433397749,
+        "std_time": 0.010470795545893332,
+        "min_time": 0.027451973999632173,
+        "max_time": 0.05105944200113299,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1963.4921875,
+          "memory_peak_mb": 1963.4921875,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 50000,
+      "num_problems_M": 8,
+      "num_threads": 16,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.04645087999961106,
+          0.04307442600111244,
+          0.036030846000358
+        ],
+        "mean_time": 0.041852050667027164,
+        "std_time": 0.004340885334386102,
+        "min_time": 0.036030846000358,
+        "max_time": 0.04645087999961106,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1963.4921875,
+          "memory_peak_mb": 1963.4921875,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 2,
+      "num_threads": 1,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.008465914001135388,
+          0.00852588999987347,
+          0.006519698999909451
+        ],
+        "mean_time": 0.00783716766697277,
+        "std_time": 0.0009319127450666026,
+        "min_time": 0.006519698999909451,
+        "max_time": 0.00852588999987347,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1963.4921875,
+          "memory_peak_mb": 1963.4921875,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 2,
+      "num_threads": 2,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.021112280001034378,
+          0.014422935000766302,
+          0.013997254000059911
+        ],
+        "mean_time": 0.016510823000620196,
+        "std_time": 0.0032583590935301673,
+        "min_time": 0.013997254000059911,
+        "max_time": 0.021112280001034378,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1963.4921875,
+          "memory_peak_mb": 1970.953125,
+          "memory_delta_mb": 7.4609375
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 2,
+      "num_threads": 4,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.014262034999774187,
+          0.015849457999138394,
+          0.011995573000604054
+        ],
+        "mean_time": 0.014035688666505544,
+        "std_time": 0.0015814617483876803,
+        "min_time": 0.011995573000604054,
+        "max_time": 0.015849457999138394,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1970.953125,
+          "memory_peak_mb": 1970.953125,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 2,
+      "num_threads": 8,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.009405745999174542,
+          0.013971144000606728,
+          0.012894355999378604
+        ],
+        "mean_time": 0.012090415333053292,
+        "std_time": 0.0019485815651560394,
+        "min_time": 0.009405745999174542,
+        "max_time": 0.013971144000606728,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1970.953125,
+          "memory_peak_mb": 1970.953125,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 2,
+      "num_threads": 12,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.011140099999465747,
+          0.015610325001034653,
+          0.014978846000303747
+        ],
+        "mean_time": 0.01390975700026805,
+        "std_time": 0.00197533817504091,
+        "min_time": 0.011140099999465747,
+        "max_time": 0.015610325001034653,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1970.953125,
+          "memory_peak_mb": 1970.953125,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 2,
+      "num_threads": 16,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.014739043999725254,
+          0.014132121999864466,
+          0.020673541999713052
+        ],
+        "mean_time": 0.016514902666434256,
+        "std_time": 0.0029510223546763,
+        "min_time": 0.014132121999864466,
+        "max_time": 0.020673541999713052,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1970.953125,
+          "memory_peak_mb": 1970.953125,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 4,
+      "method": "multiprocessing",
+      "num_processes": 8,
+      "result": {
+        "serial_time": 0.049247019000176806,
+        "parallel_time": 0.5875505720014189,
+        "speedup": 0.08381749818134443
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 4,
+      "num_threads": 1,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.018785416999890003,
+          0.02315207100036787,
+          0.013388056000621873
+        ],
+        "mean_time": 0.01844184800029325,
+        "std_time": 0.003993538695770886,
+        "min_time": 0.013388056000621873,
+        "max_time": 0.02315207100036787,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1997.015625,
+          "memory_peak_mb": 2003.1171875,
+          "memory_delta_mb": 6.1015625
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 4,
+      "num_threads": 2,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.021914343000389636,
+          0.014896827000484336,
+          0.01036883099914121
+        ],
+        "mean_time": 0.01572666700000506,
+        "std_time": 0.004749820183357561,
+        "min_time": 0.01036883099914121,
+        "max_time": 0.021914343000389636,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 2003.1171875,
+          "memory_peak_mb": 2013.66796875,
+          "memory_delta_mb": 10.55078125
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 4,
+      "num_threads": 4,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.04902084799869044,
+          0.045895590001237,
+          0.041172178000124404
+        ],
+        "mean_time": 0.04536287200001728,
+        "std_time": 0.0032262720011612266,
+        "min_time": 0.041172178000124404,
+        "max_time": 0.04902084799869044,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1983.0859375,
+          "memory_peak_mb": 1995.51953125,
+          "memory_delta_mb": 12.43359375
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 4,
+      "num_threads": 8,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.04883781500029727,
+          0.04382335199989029,
+          0.04138533900004404
+        ],
+        "mean_time": 0.04468216866674387,
+        "std_time": 0.003102474730924406,
+        "min_time": 0.04138533900004404,
+        "max_time": 0.04883781500029727,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1995.51953125,
+          "memory_peak_mb": 1995.5234375,
+          "memory_delta_mb": 0.00390625
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 4,
+      "num_threads": 12,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.05389927800024452,
+          0.04773578899948916,
+          0.04598713700033841
+        ],
+        "mean_time": 0.04920740133335736,
+        "std_time": 0.0033935945491954493,
+        "min_time": 0.04598713700033841,
+        "max_time": 0.05389927800024452,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1995.5234375,
+          "memory_peak_mb": 1995.5234375,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 4,
+      "num_threads": 16,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.05335118400034844,
+          0.042666866998843034,
+          0.03422728899931826
+        ],
+        "mean_time": 0.043415113332836576,
+        "std_time": 0.007825204765578889,
+        "min_time": 0.03422728899931826,
+        "max_time": 0.05335118400034844,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1995.5234375,
+          "memory_peak_mb": 1995.5234375,
+          "memory_delta_mb": 0.0
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 8,
+      "method": "multiprocessing",
+      "num_processes": 8,
+      "result": {
+        "serial_time": 0.10269591199903516,
+        "parallel_time": 0.6299853550008265,
+        "speedup": 0.16301317353464578
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 8,
+      "num_threads": 1,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.028521920001367107,
+          0.027846397999383043,
+          0.020612476000678726
+        ],
+        "mean_time": 0.025660264667142958,
+        "std_time": 0.003579963715808184,
+        "min_time": 0.020612476000678726,
+        "max_time": 0.028521920001367107,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 2022.1640625,
+          "memory_peak_mb": 2051.15625,
+          "memory_delta_mb": 28.9921875
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 8,
+      "num_threads": 2,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.03240245499910088,
+          0.03842953899948043,
+          0.035271388998808106
+        ],
+        "mean_time": 0.03536779433246314,
+        "std_time": 0.002461490859645245,
+        "min_time": 0.03240245499910088,
+        "max_time": 0.03842953899948043,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 2028.140625,
+          "memory_peak_mb": 2022.2890625,
+          "memory_delta_mb": -5.8515625
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 8,
+      "num_threads": 4,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.04039080900111003,
+          0.04190340599961928,
+          0.04112326100039354
+        ],
+        "mean_time": 0.04113915866704095,
+        "std_time": 0.0006176174500062985,
+        "min_time": 0.04039080900111003,
+        "max_time": 0.04190340599961928,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 2022.08984375,
+          "memory_peak_mb": 2040.47265625,
+          "memory_delta_mb": 18.3828125
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 8,
+      "num_threads": 8,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.056039568000414874,
+          0.0540939160000562,
+          0.053108647000044584
+        ],
+        "mean_time": 0.05441404366683855,
+        "std_time": 0.0012177672930086798,
+        "min_time": 0.053108647000044584,
+        "max_time": 0.056039568000414874,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 2022.09765625,
+          "memory_peak_mb": 2046.6484375,
+          "memory_delta_mb": 24.55078125
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 8,
+      "num_threads": 12,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.05743914899903757,
+          0.09284007400128758,
+          0.07990380599949276
+        ],
+        "mean_time": 0.07672767633327264,
+        "std_time": 0.014625826985079396,
+        "min_time": 0.05743914899903757,
+        "max_time": 0.09284007400128758,
+        "resource_stats": {
+          "cpu_mean": 201.2,
+          "cpu_max": 201.2,
+          "cpu_samples": 1,
+          "memory_start_mb": 2022.16796875,
+          "memory_peak_mb": 2046.6484375,
+          "memory_delta_mb": 24.48046875
+        }
+      }
+    },
+    {
+      "problem_size_N": 100000,
+      "num_problems_M": 8,
+      "num_threads": 16,
+      "num_iterations": 3,
+      "result": {
+        "times": [
+          0.06502577399987786,
+          0.07241172800058848,
+          0.06496768199940561
+        ],
+        "mean_time": 0.06746839466662398,
+        "std_time": 0.0034955449749782116,
+        "min_time": 0.06496768199940561,
+        "max_time": 0.07241172800058848,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 2022.1640625,
+          "memory_peak_mb": 2046.66015625,
+          "memory_delta_mb": 24.49609375
+        }
+      }
+    }
+  ]
+}

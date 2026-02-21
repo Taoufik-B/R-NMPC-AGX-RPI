@@ -1,0 +1,165 @@
+{
+  "system_info": {
+    "platform": "Linux-5.19.0-41-generic-x86_64-with-glibc2.35",
+    "processor": "x86_64",
+    "architecture": "x86_64",
+    "python_version": "3.11.13",
+    "cpu_count_logical": 16,
+    "cpu_count_physical": 8,
+    "total_memory_gb": 42.94007110595703,
+    "casadi_version": "3.7.2",
+    "timestamp": "2025-10-28T10:08:32.018802"
+  },
+  "solver": "mumps",
+  "benchmarks": [
+    {
+      "problem_size_N": 1000,
+      "num_problems_M": 4,
+      "method": "multiprocessing",
+      "num_processes": 8,
+      "result": {
+        "serial_time": 0.008019261000299593,
+        "parallel_time": 0.21648501200070314,
+        "speedup": 0.03704303095252408
+      }
+    },
+    {
+      "problem_size_N": 1000,
+      "num_problems_M": 4,
+      "num_threads": 1,
+      "num_iterations": 1,
+      "result": {
+        "times": [
+          0.007225644999380165
+        ],
+        "mean_time": 0.007225644999380165,
+        "std_time": 0.0,
+        "min_time": 0.007225644999380165,
+        "max_time": 0.007225644999380165,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1867.37890625,
+          "memory_peak_mb": 1867.16796875,
+          "memory_delta_mb": -0.2109375
+        }
+      }
+    },
+    {
+      "problem_size_N": 1000,
+      "num_problems_M": 4,
+      "num_threads": 2,
+      "num_iterations": 1,
+      "result": {
+        "times": [
+          0.007296719999430934
+        ],
+        "mean_time": 0.007296719999430934,
+        "std_time": 0.0,
+        "min_time": 0.007296719999430934,
+        "max_time": 0.007296719999430934,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1867.2734375,
+          "memory_peak_mb": 1868.578125,
+          "memory_delta_mb": 1.3046875
+        }
+      }
+    },
+    {
+      "problem_size_N": 1000,
+      "num_problems_M": 4,
+      "num_threads": 4,
+      "num_iterations": 1,
+      "result": {
+        "times": [
+          0.00755868400028703
+        ],
+        "mean_time": 0.00755868400028703,
+        "std_time": 0.0,
+        "min_time": 0.00755868400028703,
+        "max_time": 0.00755868400028703,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1868.578125,
+          "memory_peak_mb": 1870.45703125,
+          "memory_delta_mb": 1.87890625
+        }
+      }
+    },
+    {
+      "problem_size_N": 1000,
+      "num_problems_M": 4,
+      "num_threads": 8,
+      "num_iterations": 1,
+      "result": {
+        "times": [
+          0.008209939999687776
+        ],
+        "mean_time": 0.008209939999687776,
+        "std_time": 0.0,
+        "min_time": 0.008209939999687776,
+        "max_time": 0.008209939999687776,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1870.45703125,
+          "memory_peak_mb": 1870.55078125,
+          "memory_delta_mb": 0.09375
+        }
+      }
+    },
+    {
+      "problem_size_N": 1000,
+      "num_problems_M": 4,
+      "num_threads": 12,
+      "num_iterations": 1,
+      "result": {
+        "times": [
+          0.008032545999412832
+        ],
+        "mean_time": 0.008032545999412832,
+        "std_time": 0.0,
+        "min_time": 0.008032545999412832,
+        "max_time": 0.008032545999412832,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1870.55078125,
+          "memory_peak_mb": 1870.6015625,
+          "memory_delta_mb": 0.05078125
+        }
+      }
+    },
+    {
+      "problem_size_N": 1000,
+      "num_problems_M": 4,
+      "num_threads": 16,
+      "num_iterations": 1,
+      "result": {
+        "times": [
+          0.006956979000278807
+        ],
+        "mean_time": 0.006956979000278807,
+        "std_time": 0.0,
+        "min_time": 0.006956979000278807,
+        "max_time": 0.006956979000278807,
+        "resource_stats": {
+          "cpu_mean": 0,
+          "cpu_max": 0,
+          "cpu_samples": 0,
+          "memory_start_mb": 1870.6015625,
+          "memory_peak_mb": 1870.70703125,
+          "memory_delta_mb": 0.10546875
+        }
+      }
+    }
+  ]
+}

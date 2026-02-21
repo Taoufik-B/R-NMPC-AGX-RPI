@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the following paper."
+title: "Real-Time Embedded NMPC for Autonomous Vehicle Path Tracking with Curvature-Aware Velocity Adaptation and Sensitivity Analysis"
+authors:
+  - family-names: Belkebir
+    given-names: Taoufik
+  - family-names: Belkebir
+    given-names: Hicham
+  - family-names: Mansouri
+    given-names: Anass
+date-released: 2026-02-21
+version: "1.0.0"
+repository-code: https://github.com/Taoufik-B/R-NMPC-AGX-RPI
+license: CC-BY-4.0
+keywords:
+  - NMPC
+  - nonlinear model predictive control
+  - real-time control
+  - embedded systems
+  - autonomous vehicles
+  - path tracking
+  - curvature-aware velocity adaptation
+  - Raspberry Pi 5
+  - Jetson Xavier AGX
+  - CasADi
+  - IPOPT
+  - sensitivity analysis
+  - ISS stability
+abstract: >
+  Complete source code, simulation data, and analysis scripts for reproducing the results
+  of the manuscript submitted to MDPI Automation. Implements an NMPC framework with
+  curvature-aware velocity adaptation for autonomous vehicle path tracking, validated on
+  Raspberry Pi 5 and NVIDIA Jetson AGX Xavier. Includes ablation study, Latin Hypercube
+  sensitivity analysis, curvature constraint comparison, and ISS disturbance rejection
+  experiments.

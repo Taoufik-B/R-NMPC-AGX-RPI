@@ -1,0 +1,51 @@
+id: sc_carla_town_03_roundabout_r#010_10
+objective: "roundabout test"
+NMPC.internals:
+  dT: 0.1 #0.095 #0.05 #0.1 # This is a comment
+  N: 10 #10 # Horizon
+  nstates: 5 # number of states
+  ncontrols: 2 # number of controls
+  Q: # Stage cost
+    - 125 #125 # x
+    - 125 #125 # y
+    - 6 #6 # psi heading angle
+    - 6 #6 #0 # v velocity
+    - 0 # delta steering angle
+    # - 0.01 # delta steering angle
+  R:
+    - 125 #125 #0.1 # acceleration
+    - 25 #25 #0.003 #10 # xi steering rate
+  only_euler: False #use rk4
+
+NMPC.externals:
+  u_ref:
+    - 0 # a
+    - 0 # xi steering rate
+  vehicle:
+    # model_type: rac # (rac, fac, cog) rear axle center
+    model_type: cog # (rac, fac, cog) rear axle center
+    L: 2.9 # vehicle length
+    Lr: 1.45 # distance from rac to cog
+    bounds:
+      x:
+        - [-20000, -20000, -6.5, 0, -1.22] #lbx
+        - [20000, 200000, 6.5, 20, 1.22] #ubx
+      u:
+        - [-3, -10] #lbu v,delta
+        - [3, 10] #ubu changed to 17 ie  61.2 Km/h
+      g:
+        - [0, 0, 0, 0, 0] #lbg
+        - [0, 0, 0, 0, 0] #ubg
+
+NMPC.environment:
+  world_map: Town03_Opt #example carla map
+  trajectory:
+    wps_file: ./maps/carla_town03_roundabout_r.npy #wps file name env_mapname_date.wps (npy form)
+    wps_factor: 160 # reduce the total number of waypoints by a facotr of 4
+    wps_ds: 5 # uniform wps distance for the spline
+    s_start: 0 # starting point of the trajectory
+    s_end: -1 #20 # ending point of the trajectory
+  carla_simu: True # or Carla simulation
+  figure_export: False # export the figures
+  figure_annimate: False # export the figures
+
